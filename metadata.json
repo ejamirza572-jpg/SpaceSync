@@ -1,0 +1,9 @@
+{
+  "name": "SpaceSync",
+  "description": "Modern AI-powered interior design app with 3D visualization, AR technology, and smart furniture recommendations.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
